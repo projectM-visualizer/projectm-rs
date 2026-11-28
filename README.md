@@ -150,9 +150,9 @@ Blaquewithaq (Discord: SoFloppy#1289) - [@anomievision](https://twitter.com/anom
 [issues-url]: https://github.com/projectM-visualizer/projectm-rs/issues
 [license-shield]: https://img.shields.io/github/license/projectM-visualizer/projectm-rs.svg?style=for-the-badge
 [license-url]: https://github.com/projectM-visualizer/projectm-rs/blob/master/LICENSE
-[crates-shield]: https://img.shields.io/crates/v/projectm-rs?style=for-the-badge
-[crates-url]: https://crates.io/crates/projectm-rs
-[crates-dl-shield]: https://img.shields.io/crates/d/projectm-rs?style=for-the-badge
-[crates-dl-url]: https://crates.io/crates/projectm-rs
+[crates-shield]: https://img.shields.io/crates/v/projectm?style=for-the-badge
+[crates-url]: https://crates.io/crates/projectm
+[crates-dl-shield]: https://img.shields.io/crates/d/projectm?style=for-the-badge
+[crates-dl-url]: https://crates.io/crates/projectm
 [discord-shield]: https://img.shields.io/discord/737206408482914387?style=for-the-badge
 [discord-url]: https://discord.gg/7fQXN43n9W
