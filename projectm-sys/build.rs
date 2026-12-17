@@ -84,7 +84,7 @@ fn main() {
         // Configure and build libprojectM using CMake for Windows
         let mut cmake_config = cmake::Config::new(&projectm_path);
         cmake_config
-            .generator("Visual Studio 18 2026")
+            .generator("Visual Studio 17 2022")
             .define("CMAKE_TOOLCHAIN_FILE", vcpkg_toolchain_str)
             .define("VCPKG_TARGET_TRIPLET", "x64-windows-static-md")
             .define(
