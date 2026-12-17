@@ -40,7 +40,7 @@ include = [
 [dependencies]
 
 [build-dependencies]
-cmake = "0.1.50"
+cmake = "0.1.58"
 bindgen = "0.70.1"
 lazy_static = "1.4.0"
 
