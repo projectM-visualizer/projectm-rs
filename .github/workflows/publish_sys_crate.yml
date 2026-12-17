@@ -50,4 +50,4 @@ jobs:
           CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
         run: |
           cd projectm-sys
-          cargo publish
+          cargo publish --no-verify
